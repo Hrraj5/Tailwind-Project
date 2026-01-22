@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login With TailWindCss</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-600 flex justify-center items-center min-h-screen">
+    <div class="bg-slate-400 rounded-md p-8 shadow-lg w-full max-w-sm">
+      <h2 class="text-center text-3xl text-white mb-6 font-bold">Login</h2>
+      <form >
+        <div class="mb-4">
+          <label for="email" class="block font-sans text-lg text-gray-200 font-medium mb-2">Email</label>
+          <input class="bg-slate-600 px-3 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-700" type="email" placeholder="Email" id="email" />
+        </div>
+        <div class="mb-4">
+          <label for="password" class="block font-sans text-lg text-gray-200 font-medium mb-2">Password</label>
+          <input  class="bg-slate-600 px-3 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-700" type="password" placeholder="Password" id="password" />
+        </div>
+        <div class="mt-9 ">
+          <button class="text-center text-white rounded-sm bg-blue-700 w-full cursor-pointer hover:bg-blue-800" type="submit">Login</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
